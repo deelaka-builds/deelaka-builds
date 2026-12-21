@@ -19,8 +19,7 @@ I'm Deelaka. I build things. When a problem catches my interest I work on it unt
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Projects" width="100%"></picture>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-drone-bench-dark.svg"><img src="assets/card-drone-bench-light.svg" alt="Drone Detection Bench, a computer vision bench for detecting and classifying drones" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriba-dark.svg"><img src="assets/card-scriba-light.svg" alt="Scriba, push-to-talk dictation for Windows" width="49%"></picture>
+  <a href="https://github.com/deelaka-builds/Hierax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-drone-bench-dark.svg"><img src="assets/card-drone-bench-light.svg" alt="Hierax, multi-sensor drone detection and classification across radio, radar and camera inputs" width="49%"></picture></a>  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriba-dark.svg"><img src="assets/card-scriba-light.svg" alt="Scriba, push-to-talk dictation for Windows" width="49%"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack" width="100%"></picture>
